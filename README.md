@@ -25,6 +25,8 @@ A 100,000-row sample of the dataset (57 features, binary target) is used.
 | Random Forest | **0.956** | 0.566 | 0.7% |
 | **XGBoost** 🏆 | 0.786 | **0.573** | **28.5%** |
 
+![ROC curves for the three models on the test set](images/roc-curves.png)
+
 **What we learned**
 
 - XGBoost is the recommended model: it has the best ROC-AUC and catches far more real claimants, which matters more here than raw accuracy.
@@ -34,7 +36,7 @@ A 100,000-row sample of the dataset (57 features, binary target) is used.
 
 ## 📁 Contents
 
-- [`DAT405_ML_Project_(Notebook_+_Experiment_Log_+_AI_Report).ipynb`](DAT405_ML_Project_%28Notebook_%2B_Experiment_Log_%2B_AI_Report%29.ipynb) — the notebook, including the experiment log
+- [`insurance_claim_risk_prediction.ipynb`](insurance_claim_risk_prediction.ipynb) — the notebook, including the experiment log
 
 ## ▶️ Running it
 
